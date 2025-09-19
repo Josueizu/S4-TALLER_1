@@ -1,0 +1,20 @@
+/* Estilos específicos del formulario */
+#form-contacto input:focus, 
+#form-contacto textarea:focus {
+  outline: none;
+  border: 2px solid #2563eb;
+  box-shadow: 0 0 5px #93c5fd;
+  transition: 0.3s;
+}
+#form-contacto button {
+  background:#2563eb;
+  border:none;
+  color:#fff;
+  font-size:1rem;
+  padding:12px;
+  border-radius:6px;
+  transition:0.3s;
+}
+#form-contacto button:hover {
+  background:#1e40af;
+}

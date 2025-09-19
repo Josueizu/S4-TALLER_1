@@ -1,0 +1,51 @@
+/* Reset */
+* {margin:0; padding:0; box-sizing:border-box;}
+body {font-family: 'Segoe UI', sans-serif; line-height:1.6; color:#333;}
+
+/* Navbar */
+.navbar {display:flex; justify-content:space-between; align-items:center; padding:15px 50px; background:#fff; border-bottom:2px solid #e5e5e5; position:sticky; top:0; z-index:100;}
+.logo {font-size:1.3rem; font-weight:bold; color:#1e3a8a;}
+.logo span {color:#2563eb;}
+.nav-links {list-style:none; display:flex; gap:25px;}
+.nav-links a {text-decoration:none; color:#333; font-weight:500; transition:0.3s;}
+.nav-links a:hover, .nav-links .active {color:#2563eb; border-bottom:2px solid #2563eb; padding-bottom:2px;}
+.btn-primary {background:#2563eb; color:#fff; padding:8px 15px; border-radius:5px; text-decoration:none; transition:0.3s;}
+.btn-primary:hover {background:#1e40af;}
+.btn-secondary {background:#facc15; color:#000; padding:10px 20px; border-radius:6px; text-decoration:none; font-weight:bold; transition:0.3s;}
+.btn-secondary:hover {background:#eab308;}
+
+/* Hero */
+.hero {display:flex; justify-content:center; align-items:center; padding:60px 10%; background:linear-gradient(120deg,#1d4ed8,#2563eb); color:#fff;}
+.hero-content {flex:1;}
+.hero h1 {font-size:2.5rem; margin-bottom:20px;}
+.hero p {font-size:1.1rem; margin-bottom:20px;}
+.hero-image {flex:1; display:flex; justify-content:center;}
+.hero-image img {max-width:350px; animation: float 3s ease-in-out infinite;}
+@keyframes float {0%,100%{transform:translateY(0);} 50%{transform:translateY(-15px);}}
+
+/* Servicios */
+.servicios {padding:60px 10%; background:#f9fafb; text-align:center;}
+.servicios h2 {margin-bottom:40px; font-size:2rem; color:#1e3a8a;}
+.cards {display:flex; gap:30px; justify-content:center; flex-wrap:wrap;}
+.card {background:#fff; padding:25px; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.1); width:280px; transition:0.3s;}
+.card:hover {transform:translateY(-10px);}
+.card i {font-size:2rem; color:#2563eb; margin-bottom:15px;}
+
+/* Mision */
+.mision {padding:60px 10%; text-align:center;}
+.mv-container {display:flex; gap:30px; justify-content:center; flex-wrap:wrap;}
+.mv-container article {background:#e0f2fe; padding:20px; border-radius:8px; width:300px;}
+
+/* Contacto */
+.contacto {padding:60px 10%; background:#f1f5f9; text-align:center;}
+.contacto form {display:flex; flex-direction:column; gap:15px; max-width:500px; margin:auto;}
+.contacto input, .contacto textarea {padding:12px; border:1px solid #ccc; border-radius:6px; font-size:1rem;}
+.contacto button {cursor:pointer;}
+
+/* Footer */
+footer {background:#1e293b; color:#fff; padding:30px 10%;}
+.footer-content {display:flex; justify-content:space-between; flex-wrap:wrap;}
+.footer-content h3, .footer-content h4 {color:#facc15;}
+.socials a {color:#fff; margin-right:15px; font-size:1.3rem; transition:0.3s;}
+.socials a:hover {color:#facc15;}
+.copy {text-align:center; margin-top:20px; font-size:0.9rem;}
